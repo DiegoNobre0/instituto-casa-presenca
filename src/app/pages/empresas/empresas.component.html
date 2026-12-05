@@ -1,0 +1,106 @@
+<div class="empresas-page">
+
+  <!-- Header Editorial -->
+  <header class="empresas-hero-header">
+    <div class="header-inner">
+      <span class="eyebrow eyebrow-terracotta">EMPRESAS E GRUPOS PROFISSIONAIS</span>
+      <h1 class="empresas-hero-title font-editorial">Casa Presença para Equipes</h1>
+      <div class="ornament-divider">
+        <i class="pi pi-users ornament-icon"></i>
+      </div>
+      <p class="empresas-hero-lead">
+        Criamos experiências para empresas e grupos profissionais que querem dedicar tempo à escuta, à integração e às
+        relações de trabalho. O objetivo, o perfil do grupo, o número de participantes e o tempo disponível orientam a
+        proposta.
+      </p>
+      <div class="hero-cta-wrap">
+        <button class="btn-terracotta-luxury" (click)="whatsapp()">
+          <i class="pi pi-whatsapp"></i> SOLICITAR PROPOSTA PELO WHATSAPP
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3 Eixos para Equipes (PDF p. 7) -->
+  <section class="pillars-section">
+    <div class="pillars-container">
+      <div class="section-header-centered">
+        <span class="eyebrow eyebrow-terracotta">FRENTES DE ATUAÇÃO</span>
+        <h2 class="section-title font-editorial">O Que Trabalhamos com Sua Equipe</h2>
+        <p class="section-subtitle">
+          Cada encontro é desenhado sob medida para fortalecer a qualidade das relações e da presença no ambiente
+          profissional.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card" *ngFor="let item of pillars">
+          <div class="pillar-icon-box">
+            <i [class]="item.icon"></i>
+          </div>
+          <h3 class="pillar-title font-editorial">{{ item.title }}</h3>
+          <p class="pillar-desc">{{ item.desc }}</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como Acontece (Oliva Profundo - PDF p. 8) -->
+  <section class="how-section">
+    <div class="how-container">
+      <div class="section-header-centered">
+        <span class="eyebrow eyebrow-white">CONDUÇÃO DOS ENCONTROS</span>
+        <h2 class="section-title font-editorial text-white">Como Acontece</h2>
+        <div class="ornament-divider">
+          <i class="pi pi-sun ornament-icon"></i>
+        </div>
+        <p class="how-subtitle">
+          Conduzido por Waleska Silveira e Érica Martins em três momentos pensados para integrar experiência vivencial e
+          prática cotidiana.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card" *ngFor="let step of steps">
+          <span class="step-num">{{ step.num }}</span>
+          <h3 class="step-title font-editorial">{{ step.title }}</h3>
+          <p class="step-desc">{{ step.desc }}</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proposta Personalizada + Foto -->
+  <section class="custom-proposal-section">
+    <div class="proposal-container">
+      <div class="proposal-grid">
+        <div class="proposal-img-col">
+          <div class="proposal-img-frame">
+            <img src="assets/instituto/fundadoras-juntas-2.jpg"
+              alt="Waleska Silveira e Érica Martins - Condução para Equipes" class="proposal-img">
+          </div>
+        </div>
+
+        <div class="proposal-text-col">
+          <span class="eyebrow eyebrow-terracotta">EXPERIÊNCIA SOB MEDIDA</span>
+          <h2 class="proposal-title font-editorial">
+            Desenhada para a Realidade do <span class="editorial-italic">Seu Grupo</span>
+          </h2>
+          <p class="proposal-p">
+            Não trabalhamos com formatos engessados. Antes de propor uma vivência, conversamos sobre o momento da
+            empresa, os objetivos do encontro, o perfil da equipe, o número de participantes e o tempo disponível.
+          </p>
+          <p class="proposal-p">
+            As experiências podem acontecer em nosso espaço acolhedor ou em ambiente definido em conjunto com a
+            organização.
+          </p>
+          <button class="btn-primary-luxury"
+            (click)="whatsapp('Olá! Gostaria de conversar sobre uma proposta da Casa Presença para nossa equipe.')">
+            <i class="pi pi-whatsapp"></i> CONVERSAR SOBRE MINHA EQUIPE
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>

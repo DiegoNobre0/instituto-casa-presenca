@@ -1,0 +1,94 @@
+<nav class="luxury-navbar" [ngClass]="{'scrolled': isScrolled, 'page-interior': !isHomePage}">
+  <div class="nav-container">
+
+    <a routerLink="/" class="logo-link">
+      <img src="assets/instituto/logo-simbolo.png" alt="Instituto Casa Presença" class="brand-logo">
+      <div class="brand-text-group">
+        <span class="brand-kicker">INSTITUTO</span>
+        <span class="brand-name font-editorial">Casa Presença</span>
+      </div>
+    </a>
+
+    <div class="desktop-menu">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="nav-link">INÍCIO</a>
+      <a routerLink="/sobre" routerLinkActive="active" class="nav-link">O INSTITUTO</a>
+
+      <!-- Dropdown Vivências -->
+      <div class="nav-dropdown" (mouseenter)="projectsDropdownOpen = true" (mouseleave)="projectsDropdownOpen = false">
+        <span class="nav-link dropdown-toggle" [class.active]="isProjectsActive()">
+          VIVÊNCIAS <i class="pi pi-chevron-down dropdown-arrow" [class.rotated]="projectsDropdownOpen"></i>
+        </span>
+        <div class="dropdown-menu" [class.show]="projectsDropdownOpen">
+          <a routerLink="/vivencias" class="dropdown-item" (click)="projectsDropdownOpen = false">
+            <div class="dropdown-item-header">
+              <span class="item-title font-editorial">Vivências &amp; Encontros</span>
+              <span class="item-badge-new">RODA</span>
+            </div>
+            <span class="item-desc">Um Dia para a Vida, oficinas e livro autoral</span>
+          </a>
+          <div class="dropdown-divider"></div>
+          <a routerLink="/metodo-origem" class="dropdown-item" (click)="projectsDropdownOpen = false">
+            <div class="dropdown-item-header">
+              <span class="item-title font-editorial">Método ORIGEM</span>
+            </div>
+            <span class="item-desc">Metodologia autoral de voltar a si</span>
+          </a>
+        </div>
+      </div>
+
+      <a routerLink="/empresas" routerLinkActive="active" class="nav-link">EMPRESAS</a>
+      <a routerLink="/contato" routerLinkActive="active" class="nav-link">CONTATO</a>
+
+      <button class="nav-cta-btn" (click)="whatsapp()">
+        <i class="pi pi-whatsapp"></i> WHATSAPP
+      </button>
+    </div>
+
+    <div class="mobile-trigger">
+      <button (click)="sidebarVisible = true" class="mobile-toggle-btn" aria-label="Abrir Menu de Navegação">
+        <i class="pi pi-bars"></i>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+<p-sidebar [(visible)]="sidebarVisible" position="right" [baseZIndex]="10000" styleClass="luxury-sidebar">
+  <div class="sidebar-inner">
+    <div class="sidebar-brand">
+      <img src="assets/instituto/logo-casa-presenca.png" alt="Instituto Casa Presença" class="sidebar-logo">
+      <span class="sidebar-subtitle">DESENVOLVIMENTO HUMANO</span>
+    </div>
+
+    <div class="sidebar-links">
+      <a routerLink="/" (click)="sidebarVisible = false" routerLinkActive="active"
+        [routerLinkActiveOptions]="{exact: true}" class="sidebar-item">INÍCIO</a>
+      <a routerLink="/sobre" (click)="sidebarVisible = false" routerLinkActive="active" class="sidebar-item">O INSTITUTO & FUNDADORAS</a>
+
+      <div class="sidebar-products-group">
+        <span class="sidebar-group-label">VIVÊNCIAS & PROJETOS</span>
+        <a routerLink="/vivencias" (click)="sidebarVisible = false" routerLinkActive="active" class="sidebar-item sidebar-sub-item">
+          <span>UM DIA PARA A VIDA & VIVÊNCIAS</span>
+          <span class="sidebar-badge-new">RODA</span>
+        </a>
+        <a routerLink="/metodo-origem" (click)="sidebarVisible = false" routerLinkActive="active" class="sidebar-item sidebar-sub-item">
+          <span>MÉTODO ORIGEM</span>
+        </a>
+      </div>
+
+      <a routerLink="/empresas" (click)="sidebarVisible = false" routerLinkActive="active" class="sidebar-item">CASA PRESENÇA PARA EQUIPES</a>
+      <a routerLink="/contato" (click)="sidebarVisible = false" routerLinkActive="active" class="sidebar-item">CONTATO</a>
+    </div>
+
+    <div class="sidebar-action">
+      <button class="sidebar-cta-btn" (click)="whatsapp(); sidebarVisible = false">
+        <i class="pi pi-whatsapp"></i> FALAR NO WHATSAPP
+      </button>
+      <div class="sidebar-social">
+        <a href="https://www.instagram.com/casapresencainstituto" target="_blank" rel="noopener noreferrer">
+          <i class="pi pi-instagram"></i> &#64;casapresencainstituto
+        </a>
+      </div>
+    </div>
+  </div>
+</p-sidebar>

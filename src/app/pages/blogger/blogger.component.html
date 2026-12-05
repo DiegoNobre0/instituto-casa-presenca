@@ -1,0 +1,92 @@
+<div class="blog-page">
+    
+    <header class="page-header">
+        <span class="page-eyebrow">Artigos & Reflexões</span>
+        <h1 class="page-title">THE EDITORIAL</h1>
+        <div class="header-line"></div>
+        <p class="page-subtitle">Ensaios sobre psicanálise, autoconhecimento, vínculos afetivos e a jornada de cura interior.</p>
+    </header>
+
+    <section class="social-section">
+        <div class="social-container">
+            
+            <div class="social-header">
+                <div class="profile-info">
+                    <i class="pi pi-instagram"></i>
+                    <h2 class="profile-name">@waleskasilveirapsi</h2>
+                </div>
+                
+                <a href="https://www.instagram.com/waleskasilveirapsi" target="_blank" class="btn-follow">
+                    SEGUIR NO INSTAGRAM
+                </a>
+            </div>
+
+            <div class="header-line white-line"></div>
+
+            <div class="instagram-grid">
+                <div *ngFor="let post of instagramPosts" class="insta-item" (click)="openInstagramPost(post.permalink)">
+                    
+                    <div *ngIf="post.media_type === 'VIDEO'" class="media-content">
+                        <video controlsList="nodownload" muted>
+                            <source [src]="post.media_url" type="video/mp4">
+                        </video>
+                        <div class="play-icon"><i class="pi pi-play"></i></div>
+                    </div>
+
+                    <div *ngIf="post.media_type === 'IMAGE' || post.media_type === 'CAROUSEL_ALBUM'" class="media-content">
+                        <img [src]="post.media_url" alt="Instagram Post">
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="blog-section">
+        <div class="blog-container">
+            <span class="section-eyebrow">Acervo Clínico</span>
+            <h2 class="section-title">ÚLTIMAS PUBLICAÇÕES</h2>
+            <div class="header-line gold-line"></div>
+
+            <div class="posts-grid">
+                <article class="post-card" *ngFor="let post of paginatedPost" (click)="getPostBlogger(post.id)">
+                    
+                    <div class="post-image">
+                        <img [src]="extractImageUrl(post.content)" alt="Capa da publicação" onerror="this.src='assets/foto17.jpeg'">
+                    </div>
+
+                    <div class="post-content">
+                        <span class="post-date">
+                            <i class="pi pi-calendar"></i> {{ formatDate(post.published) }}
+                        </span>
+                        
+                        <h3 class="post-title">{{ extractTitle(post.title) }}</h3>
+                        
+                        <p class="post-excerpt" [innerHTML]="extractSummary(post.content)"></p>
+                        
+                        <div class="post-footer">
+                            <span class="read-more">LER ARTIGO COMPLETO <i class="pi pi-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="pagination-controls" *ngIf="bloggerPosts && bloggerPosts.length > postsPerPage">
+                <button pButton pRipple icon="pi pi-angle-left" 
+                        class="p-button-rounded p-button-outlined btn-nav"
+                        (click)="prevPageBlog()" 
+                        [disabled]="currentPage === 1"></button>
+                
+                <span class="page-number">Página {{ currentPage }}</span>
+
+                <button pButton pRipple icon="pi pi-angle-right" 
+                        class="p-button-rounded p-button-outlined btn-nav"
+                        (click)="nextPageBlog()" 
+                        [disabled]="(currentPage * postsPerPage) >= bloggerPosts.length"></button>
+            </div>
+
+        </div>
+    </section>
+
+</div>

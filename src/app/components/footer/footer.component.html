@@ -1,0 +1,94 @@
+<footer class="luxury-footer">
+
+  <div class="footer-container">
+
+    <!-- Coluna 1: Marca & Propósito -->
+    <div class="footer-col brand-col">
+      <div class="footer-logo-area">
+        <img src="assets/instituto/logo-casa-presenca.png" alt="Instituto Casa Presença" class="footer-logo">
+      </div>
+
+      <p class="footer-bio">
+        Um espaço de encontro, presença e conexão. Experiências de cuidado e desenvolvimento humano que integram a
+        escuta psicanalítica e o olhar transpessoal para pessoas, grupos e organizações.
+      </p>
+
+      <div class="footer-contact-details">
+        <a (click)="whatsapp()" class="contact-line contact-clickable">
+          <i class="pi pi-whatsapp"></i>
+          <span>(71) 99211-7598</span>
+        </a>
+        <a href="https://www.instagram.com/casapresencainstituto" target="_blank" rel="noopener noreferrer"
+          class="contact-line contact-clickable">
+          <i class="pi pi-instagram"></i>
+          <span>&#64;casapresencainstituto</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Coluna 2: Navegação -->
+    <div class="footer-col links-col">
+      <h4 class="col-heading font-editorial">NAVEGAÇÃO</h4>
+      <ul class="footer-nav-list">
+        <li><a routerLink="/">Início</a></li>
+        <li><a routerLink="/sobre">O Instituto &amp; Fundadoras</a></li>
+        <li><a routerLink="/vivencias">Vivências &amp; Um Dia para a Vida</a></li>
+        <li><a routerLink="/empresas">Casa Presença para Equipes</a></li>
+        <li><a routerLink="/metodo-origem">Método ORIGEM</a></li>
+        <li><a routerLink="/contato">Contato &amp; WhatsApp</a></li>
+      </ul>
+    </div>
+
+    <!-- Coluna 3: Frentes & Projetos -->
+    <div class="footer-col specialties-col">
+      <h4 class="col-heading font-editorial">PROJETOS</h4>
+      <ul class="specialties-nav-list">
+        <li><i class="pi pi-sparkles"></i> Um Dia para a Vida</li>
+        <li><i class="pi pi-sparkles"></i> Encontros e Rodas em Grupo</li>
+        <li><i class="pi pi-sparkles"></i> Oficinas &amp; Cursos</li>
+        <li><i class="pi pi-sparkles"></i> Casa Presença para Equipes</li>
+        <li><i class="pi pi-sparkles"></i> Método ORIGEM</li>
+        <li><i class="pi pi-sparkles"></i> Livro: Nós Duas, o Campo e a Cura</li>
+      </ul>
+    </div>
+
+    <!-- Coluna 4: Atendimento Direto via WhatsApp -->
+    <div class="footer-col cta-col">
+      <h4 class="col-heading font-editorial">CONVERSE CONOSCO</h4>
+      <p class="footer-cta-text">
+        Quer participar das próximas vivências, conhecer os projetos ou levar a Casa Presença para a sua equipe?
+        Atendemos diretamente pelo WhatsApp.
+      </p>
+
+      <button type="button" class="btn-footer-whatsapp" (click)="whatsapp()">
+        <i class="pi pi-whatsapp"></i> FALAR NO WHATSAPP
+      </button>
+
+      <div class="founders-instagram">
+        <span class="founders-label">Fundadoras:</span>
+        <a href="https://www.instagram.com/waleskasilveirapsi" target="_blank" rel="noopener noreferrer">
+          &#64;waleskasilveirapsi
+        </a>
+        <span class="dot">•</span>
+        <a href="https://www.instagram.com/ericamartins_terapeuta" target="_blank" rel="noopener noreferrer">
+          &#64;ericamartins_terapeuta
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom-bar">
+    <div class="bottom-container">
+      <p class="copyright-text">
+        © {{ currentYear }} Instituto Casa Presença — Waleska Silveira &amp; Érica Martins. Todos os Direitos Reservados.
+      </p>
+      <div class="footer-social-links">
+        <a href="https://www.instagram.com/casapresencainstituto" target="_blank" rel="noopener noreferrer">
+          <i class="pi pi-instagram"></i> &#64;casapresencainstituto
+        </a>
+      </div>
+    </div>
+  </div>
+
+</footer>

@@ -1,0 +1,352 @@
+<div class="luxury-home">
+
+  <!-- 1. HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-container">
+
+      <!-- Coluna Visual: As Fundadoras -->
+      <div class="hero-visual-col">
+        <div class="portrait-art-frame">
+          <div class="watercolor-halo"></div>
+          <div class="portrait-img-box">
+            <img src="assets/instituto/fundadoras-juntas-1.jpg"
+              alt="Waleska Silveira e Érica Martins - Fundadoras do Instituto Casa Presença" class="hero-portrait">
+          </div>
+          <div class="portrait-accent-tag">
+            <span class="tag-title">Waleska Silveira &amp; Érica Martins</span>
+            <span class="tag-sub">Fundadoras do Instituto Casa Presença</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coluna Editorial: Texto & Ação -->
+      <div class="hero-text-col">
+        <span class="eyebrow eyebrow-terracotta">INSTITUTO CASA PRESENÇA</span>
+
+        <h1 class="hero-heading font-editorial">
+          Um Espaço de Encontro, <br>
+          <span class="editorial-italic">Presença</span> e Conexão.
+        </h1>
+
+        <p class="hero-description">
+          Experiências de presença, cuidado e desenvolvimento humano para pessoas, grupos e organizações — reunindo a
+          escuta psicanalítica e o olhar transpessoal para fortalecer vínculos e ampliar a consciência.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn-terracotta-luxury"
+            (click)="whatsapp('Olá! Gostaria de saber mais sobre as vivências e projetos do Instituto Casa Presença.')">
+            <i class="pi pi-whatsapp"></i> FALAR NO WHATSAPP
+          </button>
+          <button class="btn-outline-luxury" (click)="navigateTo('/vivencias')">
+            CONHECER AS VIVÊNCIAS
+          </button>
+        </div>
+
+        <div class="hero-badges">
+          <div class="badge-item">
+            <i class="pi pi-sparkles"></i>
+            <span>Vivências Integrativas</span>
+          </div>
+          <div class="badge-item">
+            <i class="pi pi-heart"></i>
+            <span>Escuta &amp; Cuidado</span>
+          </div>
+          <div class="badge-item">
+            <i class="pi pi-users"></i>
+            <span>Pessoas, Grupos &amp; Empresas</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 2. A ESSÊNCIA DO INSTITUTO -->
+  <section class="visionary-section">
+    <div class="visionary-container">
+
+      <div class="visionary-image-col">
+        <div class="visionary-frame">
+          <div class="frame-gold-border"></div>
+          <img src="assets/instituto/fundadoras-conversa.jpg"
+            alt="Waleska Silveira e Érica Martins em momento de escuta e diálogo" class="visionary-img">
+        </div>
+      </div>
+
+      <div class="visionary-content-col">
+        <span class="eyebrow">O INSTITUTO</span>
+        <h2 class="visionary-title font-editorial">
+          Prazer, Somos o <br>
+          <span class="editorial-italic">Instituto Casa Presença</span>.
+        </h2>
+
+        <div class="quote-pill">
+          <i class="pi pi-sparkles"></i>
+          <span>"Acolhimento na essência. Sensibilidade no olhar. Responsabilidade no cuidar."</span>
+        </div>
+
+        <p class="visionary-bio">
+          A Casa Presença nasceu do encontro entre Waleska Silveira e Érica Martins. Estudos compartilhados e
+          experiências com grupos deram forma a um projeto que reúne a escuta psicanalítica e o olhar transpessoal.
+        </p>
+
+        <p class="visionary-bio">
+          Criamos espaços para desacelerar, escutar o que sentimos e perceber como nos relacionamos. O encontro com o
+          corpo, com a própria história e com o outro orienta o trabalho de fortalecer vínculos e ampliar a consciência
+          sobre nós mesmos, nossas relações e nossa maneira de estar na vida.
+        </p>
+
+        <div class="visionary-action">
+          <button class="btn-primary-luxury" (click)="navigateTo('/sobre')">
+            CONHEÇA O INSTITUTO E AS FUNDADORAS
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3. VIVÊNCIAS, PROJETOS & ATUAÇÃO -->
+  <section class="programs-section">
+    <div class="programs-container">
+
+      <div class="section-header-centered">
+        <span class="eyebrow eyebrow-terracotta">VIVÊNCIAS &amp; PROJETOS</span>
+        <h2 class="section-title font-editorial">Caminhos de Presença e Consciência</h2>
+        <div class="ornament-divider">
+          <i class="pi pi-sun ornament-icon"></i>
+        </div>
+        <p class="section-subtitle">
+          Propostas integrativas que unem respiração, escuta, simbolismo, consciência corporal e reflexão sobre os
+          vínculos.
+        </p>
+      </div>
+
+      <div class="programs-grid">
+
+        <!-- Card 1: Um Dia para a Vida -->
+        <div class="luxury-program-card featured">
+          <div class="card-badge" style="background: var(--terracotta-color);">VIVÊNCIA</div>
+          <div class="card-crest" style="background: var(--terracotta-soft); color: var(--terracotta-color);">
+            <i class="pi pi-sun"></i>
+          </div>
+          <span class="card-category" style="color: var(--terracotta-color);">ENCONTROS EM RODA</span>
+          <h3 class="card-title font-editorial">Um Dia para a Vida</h3>
+          <p class="card-desc">
+            Série de vivências em roda para mulheres, conduzida por Waleska e Érica. Um convite a desacelerar no ritmo
+            acelerado e olhar para si com sentido e presença.
+          </p>
+          <ul class="card-features">
+            <li><i class="pi pi-check"></i> Práticas integrativas e sensoriais</li>
+            <li><i class="pi pi-check"></i> Temas: psicossomática, feminino e masculino</li>
+            <li><i class="pi pi-check"></i> Escuta, troca e expressão simbólica</li>
+          </ul>
+          <button class="btn-card-action btn-featured-action" (click)="navigateTo('/vivencias')">
+            CONHECER AS VIVÊNCIAS
+          </button>
+        </div>
+
+        <!-- Card 2: Casa Presença para Equipes -->
+        <div class="luxury-program-card">
+          <div class="card-crest">
+            <i class="pi pi-users"></i>
+          </div>
+          <span class="card-category">EMPRESAS &amp; ORGANIZAÇÕES</span>
+          <h3 class="card-title font-editorial">Casa Presença para Equipes</h3>
+          <p class="card-desc">
+            Experiências sob medida para empresas e grupos profissionais que desejam dedicar tempo à escuta, à
+            integração e às relações de trabalho.
+          </p>
+          <ul class="card-features">
+            <li><i class="pi pi-check"></i> Comunicação e escuta em equipe</li>
+            <li><i class="pi pi-check"></i> Integração e pertencimento</li>
+            <li><i class="pi pi-check"></i> Presença, pausa e bem-estar</li>
+          </ul>
+          <button class="btn-card-action" (click)="navigateTo('/empresas')">
+            PROPOSTAS PARA EMPRESAS
+          </button>
+        </div>
+
+        <!-- Card 3: Método Origem -->
+        <div class="luxury-program-card featured">
+          <div class="card-badge">AUTORAL</div>
+          <div class="card-crest">
+            <i class="pi pi-compass"></i>
+          </div>
+          <span class="card-category">METODOLOGIA AUTORAL</span>
+          <h3 class="card-title font-editorial">Método ORIGEM</h3>
+          <p class="card-desc">
+            Metodologia autoral voltada ao autoconhecimento e à ampliação da consciência para reconhecer padrões
+            emocionais e relacionais na vida cotidiana.
+          </p>
+          <ul class="card-features">
+            <li><i class="pi pi-check"></i> Diferentes perspectivas terapêuticas</li>
+            <li><i class="pi pi-check"></i> Jornada em 5 movimentos conscientes</li>
+            <li><i class="pi pi-check"></i> Formatos presencial, online e híbrido</li>
+          </ul>
+          <button class="btn-card-action" (click)="navigateTo('/metodo-origem')">
+            CONHECER O MÉTODO
+          </button>
+        </div>
+
+        <!-- Card 4: Livro -->
+        <div class="luxury-program-card">
+          <div class="card-crest">
+            <i class="pi pi-book"></i>
+          </div>
+          <span class="card-category">LIVRO EM PREPARAÇÃO</span>
+          <h3 class="card-title font-editorial">Nós Duas, o Campo e a Cura</h3>
+          <p class="card-desc">
+            Obra escrita por Waleska Silveira e Érica Martins nascida da experiência terapêutica compartilhada e dos
+            novos sentidos que emergem na relação.
+          </p>
+          <ul class="card-features">
+            <li><i class="pi pi-check"></i> Relatos e reflexões sobre o campo</li>
+            <li><i class="pi pi-check"></i> Olhar para processos inconscientes</li>
+            <li><i class="pi pi-check"></i> Escrita a quatro mãos das fundadoras</li>
+          </ul>
+          <button class="btn-card-action" (click)="navigateTo('/vivencias', 'projetos-autorais')">
+            SAIBA MAIS
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. COMO ACONTECE (SEÇÃO OLIVA PROFUNDO) -->
+  <section class="transformations-section">
+    <div class="transformations-container">
+
+      <div class="transformations-header">
+        <span class="eyebrow eyebrow-white">CONDUÇÃO &amp; AMBIÊNCIA</span>
+        <h2 class="transformations-title font-editorial">
+          Como Acontece Cada Encontro
+        </h2>
+        <p class="transformations-subtitle">
+          Cada vivência é planejada e conduzida por Waleska e Érica com respeito ao ritmo, à história e aos limites de
+          cada participante e grupo.
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card" *ngFor="let step of processSteps">
+          <div class="quote-symbol">{{ step.num }}</div>
+          <h3 class="step-card-title font-editorial">{{ step.title }}</h3>
+          <p class="testimonial-text">{{ step.desc }}</p>
+        </div>
+      </div>
+
+      <div class="transformation-quote-banner">
+        <p class="banner-quote font-editorial">
+          "A Casa faz parte da experiência: a forma de receber, a ambientação, os elementos naturais e a organização do
+          espaço favorecem o acolhimento e a presença."
+        </p>
+        <span class="banner-author">— Instituto Casa Presença</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5. QUEM CONDUZ -->
+  <section class="founders-preview-section">
+    <div class="founders-preview-container">
+      <div class="section-header-centered">
+        <span class="eyebrow eyebrow-terracotta">QUEM CONDUZ</span>
+        <h2 class="section-title font-editorial">Waleska Silveira &amp; Érica Martins</h2>
+        <div class="ornament-divider">
+          <i class="pi pi-heart ornament-icon"></i>
+        </div>
+        <p class="section-subtitle">
+          Concebem e facilitam juntas as vivências do Instituto, reunindo a escuta dos processos emocionais, a atenção ao
+          corpo e práticas simbólicas.
+        </p>
+      </div>
+
+      <div class="founders-preview-grid">
+        <article class="founder-preview-card">
+          <div class="founder-photo-wrap">
+            <img src="assets/instituto/waleska-silveira.jpg" alt="Waleska Silveira" class="founder-photo">
+          </div>
+          <div class="founder-info">
+            <span class="founder-role">PSICANALISTA CLÍNICA &amp; HIPNOTERAPEUTA</span>
+            <h3 class="founder-name font-editorial">Waleska Silveira</h3>
+            <p class="founder-summary">
+              Atuação clínica desde 2016. Graduada em Serviço Social, pós-graduada em Sexologia, com formações em Terapia
+              de Casal, Neurociência e Comportamento Humano, Barras de Access e Hipnoterapia.
+            </p>
+            <a href="https://www.instagram.com/waleskasilveirapsi" target="_blank" rel="noopener noreferrer"
+              class="founder-insta">
+              <i class="pi pi-instagram"></i> &#64;waleskasilveirapsi
+            </a>
+          </div>
+        </article>
+
+        <article class="founder-preview-card">
+          <div class="founder-photo-wrap">
+            <img src="assets/instituto/erica-martins.jpg" alt="Érica Martins" class="founder-photo">
+          </div>
+          <div class="founder-info">
+            <span class="founder-role">TERAPEUTA TRANSPESSOAL &amp; GRADUANDA EM PSICOLOGIA</span>
+            <h3 class="founder-name font-editorial">Érica Martins</h3>
+            <p class="founder-summary">
+              Mais de dez anos de atuação. Formação e experiência em Constelação Familiar Sistêmica, Hipnoterapia, Reiki,
+              Meditação e Dinâmica Energética do Psiquismo, conduzindo grupos e rodas terapêuticas.
+            </p>
+            <a href="https://www.instagram.com/ericamartins_terapeuta" target="_blank" rel="noopener noreferrer"
+              class="founder-insta">
+              <i class="pi pi-instagram"></i> &#64;ericamartins_terapeuta
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <div class="founders-shared-note">
+        <i class="pi pi-verified"></i>
+        <span>Ambas têm formação em Ressonância Psicoterapêutica® Nível 2 pelo Instituto Idalino.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. INSTAGRAM SHOWCASE -->
+  <section class="instagram-section">
+    <div class="instagram-container">
+      <div class="instagram-card">
+        <div class="instagram-info">
+          <i class="pi pi-instagram insta-icon"></i>
+          <span class="eyebrow eyebrow-terracotta">ACOMPANHE NO INSTAGRAM</span>
+          <h2 class="insta-title font-editorial">&#64;casapresencainstituto</h2>
+          <p class="insta-desc">
+            Um espaço de encontro, presença e conexão. Acompanhe nossos bastidores, convites para o Um Dia para a Vida,
+            reflexões e novas datas de vivências.
+          </p>
+          <a href="https://www.instagram.com/casapresencainstituto" target="_blank" rel="noopener noreferrer"
+            class="btn-gold-luxury">
+            <i class="pi pi-instagram"></i> SEGUIR O INSTITUTO
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CTA FINAL (WHATSAPP) -->
+  <section class="clinic-cta-section">
+    <div class="clinic-cta-container">
+      <div class="cta-box">
+        <span class="eyebrow eyebrow-terracotta">CONVITE À PRESENÇA</span>
+        <h2 class="cta-heading font-editorial">Quer Viver Uma Experiência na Casa Presença?</h2>
+        <p class="cta-text">
+          Converse diretamente pelo WhatsApp para saber sobre as próximas turmas do Um Dia para a Vida, projetos
+          autorais ou propostas personalizadas para empresas e grupos profissionais.
+        </p>
+        <button class="btn-terracotta-luxury cta-btn-large"
+          (click)="whatsapp('Olá! Gostaria de receber informações sobre as próximas vivências do Instituto Casa Presença.')">
+          <i class="pi pi-whatsapp"></i> CONVERSAR NO WHATSAPP
+        </button>
+      </div>
+    </div>
+  </section>
+
+</div>

@@ -1,0 +1,282 @@
+/* ==========================================================================
+   INSTITUTO CASA PRESENÇA
+   Design System: Orgânico Editorial (Verde Oliva, Linho, Terracota & Ocre)
+   ========================================================================== */
+
+/* 1. DESIGN TOKENS (VARIÁVEIS GLOBAIS) */
+:root {
+  /* Verde Oliva Institucional (Base do Portfólio & Broto da Logo) */
+  --primary-color: #2E3528;         /* Oliva Profundo */
+  --primary-dark: #1E241A;          /* Oliva Noturno */
+  --primary-light: #5D6B35;         /* Oliva Folha da Logo */
+  --primary-soft: rgba(46, 53, 40, 0.08);
+
+  /* Ocre / Dourado Solar da Logo */
+  --gold-color: #C48F36;            /* Dourado Solar */
+  --gold-dark: #A17222;             /* Ocre Profundo */
+  --gold-light: #E2BE79;            /* Dourado Suave */
+  --gold-soft: rgba(196, 143, 54, 0.16);
+
+  /* Terracota Orgânica (Figuras da Logo & Portfólio) */
+  --terracotta-color: #A6522C;      /* Terracota Queimado */
+  --terracotta-dark: #873E1E;       /* Terracota Profundo */
+  --terracotta-light: #C97650;      /* Terracota Suave */
+  --terracotta-soft: rgba(166, 82, 44, 0.12);
+
+  /* Marrom Casa (Traço da Casa na Logo) */
+  --earth-brown: #4F230E;
+
+  /* Superfícies & Fundos Naturais */
+  --bg-linen: #F7F3EC;              /* Linho Natural Claro */
+  --bg-warm: #EFE7DB;               /* Creme Aconchegante do Portfólio */
+  --bg-card: #FFFFFF;               /* Branco Puro */
+  --bg-input: #FCF9F4;              /* Fundo de Input Leve */
+  --border-delicate: #E2D8C8;       /* Borda Orgânica Suave */
+  --border-focus: #C48F36;
+
+  /* Tipografia & Contrastes */
+  --text-main: #25241E;             /* Espresso Oliva */
+  --text-muted: #615B50;            /* Taupe Natural */
+  --text-light: #F7F3EC;            /* Linho Claro */
+
+  /* Fontes Editoriais */
+  --font-editorial: 'Cormorant Garamond', Garamond, Georgia, serif;
+  --font-title: 'Cinzel', serif;
+  --font-sans: 'Montserrat', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Sombras Sutis */
+  --shadow-subtle: 0 4px 20px rgba(46, 53, 40, 0.05);
+  --shadow-card: 0 12px 32px rgba(46, 53, 40, 0.08);
+  --shadow-hover: 0 20px 42px rgba(46, 53, 40, 0.12);
+  --shadow-gold: 0 8px 25px rgba(196, 143, 54, 0.28);
+
+  /* Transições Suaves */
+  --transition-smooth: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* 2. RESET E BASE */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--text-main);
+  background-color: var(--bg-linen);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 3. TIPOGRAFIA EDITORIAL */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--primary-color);
+  font-weight: 500;
+  margin-top: 0;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-title {
+  font-family: var(--font-title);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+/* Eyebrows (Rótulos elegantes de seção) */
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.eyebrow-terracotta {
+  color: var(--terracotta-color);
+}
+
+.eyebrow-white {
+  color: var(--gold-light);
+}
+
+/* Linhas decorativas */
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1.25rem auto;
+
+  &::before, &::after {
+    content: '';
+    height: 1px;
+    width: 60px;
+    background: var(--gold-color);
+    opacity: 0.65;
+  }
+
+  .ornament-icon {
+    color: var(--gold-color);
+    font-size: 0.85rem;
+  }
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-smooth);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 4. BOTÕES CUSTOMIZADOS GLOBAIS */
+.btn-primary-luxury {
+  background: var(--primary-color) !important;
+  color: #FFFFFF !important;
+  border: 1px solid var(--primary-color) !important;
+  font-family: var(--font-sans) !important;
+  font-size: 0.78rem !important;
+  letter-spacing: 0.18em !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  padding: 0.9rem 1.85rem !important;
+  border-radius: 3px !important;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: var(--transition-smooth) !important;
+  box-shadow: var(--shadow-subtle);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+
+  &:hover {
+    background: var(--primary-dark) !important;
+    border-color: var(--primary-dark) !important;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card);
+  }
+}
+
+.btn-terracotta-luxury {
+  background: var(--terracotta-color) !important;
+  color: #FFFFFF !important;
+  border: 1px solid var(--terracotta-color) !important;
+  font-family: var(--font-sans) !important;
+  font-size: 0.78rem !important;
+  letter-spacing: 0.18em !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  padding: 0.9rem 1.85rem !important;
+  border-radius: 3px !important;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: var(--transition-smooth) !important;
+  box-shadow: 0 6px 20px rgba(166, 82, 44, 0.25);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+
+  &:hover {
+    background: var(--terracotta-dark) !important;
+    border-color: var(--terracotta-dark) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(166, 82, 44, 0.35);
+  }
+}
+
+.btn-outline-luxury {
+  background: transparent !important;
+  color: var(--primary-color) !important;
+  border: 1px solid var(--primary-color) !important;
+  font-family: var(--font-sans) !important;
+  font-size: 0.78rem !important;
+  letter-spacing: 0.18em !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  padding: 0.85rem 1.75rem !important;
+  border-radius: 3px !important;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: var(--transition-smooth) !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+
+  &:hover {
+    background: var(--primary-color) !important;
+    color: #FFFFFF !important;
+    transform: translateY(-2px);
+  }
+}
+
+.btn-gold-luxury {
+  background: var(--gold-color) !important;
+  color: #FFFFFF !important;
+  border: 1px solid var(--gold-color) !important;
+  font-family: var(--font-sans) !important;
+  font-size: 0.78rem !important;
+  letter-spacing: 0.18em !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  padding: 0.9rem 1.85rem !important;
+  border-radius: 3px !important;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: var(--transition-smooth) !important;
+  box-shadow: var(--shadow-gold);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+
+  &:hover {
+    background: var(--gold-dark) !important;
+    border-color: var(--gold-dark) !important;
+    transform: translateY(-2px);
+  }
+}
+
+/* Toast do PrimeNG */
+.p-toast {
+  font-family: var(--font-body);
+}
+
+/* Scrollbar Elegante */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-linen);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold-light);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-color);
+}

@@ -1,0 +1,159 @@
+<div class="luxury-services-page">
+
+  <!-- Header Editorial -->
+  <header class="services-hero-header">
+    <div class="header-inner">
+      <span class="eyebrow eyebrow-terracotta">VIVÊNCIAS &amp; PROJETOS</span>
+      <h1 class="services-hero-title font-editorial">Encontros em Grupo &amp; Projetos Autorais</h1>
+      <div class="ornament-divider">
+        <i class="pi pi-sun ornament-icon"></i>
+      </div>
+      <p class="services-hero-lead">
+        As vivências do Instituto podem integrar respiração, meditação, rodas temáticas, escrita, expressão corporal e
+        simbólica, experiências sensoriais e práticas integrativas. A escolha dos recursos parte da intenção de cada
+        encontro.
+      </p>
+    </div>
+  </header>
+
+  <!-- Destaque Principal: Um Dia para a Vida -->
+  <section class="access-bars-section">
+    <div class="access-bars-container">
+
+      <div class="access-content">
+        <span class="eyebrow eyebrow-terracotta">SÉRIE DE VIVÊNCIAS EM RODA</span>
+        <h2 class="access-title font-editorial">
+          Um Dia para a Vida: <br>
+          <span class="editorial-italic">Um Convite à Presença</span>
+        </h2>
+
+        <p class="access-intro">
+          Uma experiência que convida a desacelerar do ritmo apressado do cotidiano para olhar com cuidado para dentro e
+          para as próprias relações. Conduzida em roda por Waleska Silveira e Érica Martins.
+        </p>
+
+        <div class="access-info-box">
+          <h4 class="font-editorial">Temas &amp; Práticas Integradas</h4>
+          <p>
+            Através de práticas integrativas, momentos de escuta, troca e compartilhamento, cada encontro abre caminho
+            para novos sentidos e possibilidades de transformação. Entre os temas já trabalhados estão a
+            <strong>psicossomática</strong> e o <strong>feminino e o masculino</strong>.
+          </p>
+        </div>
+
+        <div class="access-info-box">
+          <h4 class="font-editorial">Recursos de Cada Encontro</h4>
+          <ul class="resources-checklist">
+            <li *ngFor="let r of resources"><i class="pi pi-check"></i> {{ r }}</li>
+          </ul>
+        </div>
+
+        <button class="btn-terracotta-luxury"
+          (click)="whatsapp('Olá! Quero saber sobre a próxima edição da vivência Um Dia para a Vida.')">
+          <i class="pi pi-whatsapp"></i> QUERO PARTICIPAR DA PRÓXIMA RODA
+        </button>
+      </div>
+
+      <div class="access-visual">
+        <div class="access-img-frame">
+          <img src="assets/instituto/vivencia-roda.jpg" alt="Vivência em roda Um Dia para a Vida" class="access-img">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Públicos & Formatos -->
+  <section class="modalities-section">
+    <div class="modalities-container">
+
+      <div class="section-header-centered">
+        <span class="eyebrow eyebrow-terracotta">PARA QUEM É A CASA</span>
+        <h2 class="section-title font-editorial">Vivências, Oficinas e Públicos</h2>
+        <p class="section-subtitle">
+          Experiências planejadas para diferentes momentos, formatos e públicos — individuais em grupo, relacionais e
+          corporativos.
+        </p>
+      </div>
+
+      <div class="modalities-grid">
+        <div class="modality-card" *ngFor="let item of audiences" [class.featured]="item.featured">
+          <div class="modality-badge" *ngIf="item.badge">{{ item.badge }}</div>
+          <div class="modality-icon-box">
+            <i [class]="item.icon"></i>
+          </div>
+          <span class="modality-tag">{{ item.tag }}</span>
+          <h3 class="modality-title font-editorial">{{ item.title }}</h3>
+          <p class="modality-text">{{ item.desc }}</p>
+          <button class="btn-card-action" [class.btn-featured-action]="item.featured" (click)="item.action()">
+            {{ item.cta }}
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projetos Autorais (Oliva Profundo) -->
+  <section class="scope-section" id="projetos-autorais">
+    <div class="scope-container">
+
+      <div class="section-header-centered">
+        <span class="eyebrow eyebrow-white">PROJETOS AUTORAIS</span>
+        <h2 class="section-title font-editorial text-white">O Que Construímos Juntas</h2>
+        <div class="ornament-divider">
+          <i class="pi pi-sparkles ornament-icon"></i>
+        </div>
+        <p class="scope-lead-white">
+          Iniciativas autorais de Waleska Silveira e Érica Martins que ampliam a escuta, a consciência e os sentidos da
+          relação terapêutica.
+        </p>
+      </div>
+
+      <div class="authorial-grid">
+
+        <article class="scope-item authorial-card">
+          <div class="authorial-top">
+            <i class="pi pi-compass"></i>
+            <span class="authorial-kicker">METODOLOGIA AUTORAL</span>
+          </div>
+          <h3 class="scope-name font-editorial">Método Origem</h3>
+          <p class="scope-desc">
+            Metodologia autoral voltada ao autoconhecimento e à ampliação da consciência. Reúne diferentes perspectivas
+            terapêuticas para refletir sobre padrões emocionais e relacionais e reconhecer como eles aparecem na vida
+            cotidiana.
+          </p>
+          <p class="authorial-format">
+            <i class="pi pi-globe"></i> Concebido para os formatos presencial, online e híbrido.
+          </p>
+          <button class="btn-authorial-link" (click)="goTo('/metodo-origem')">
+            CONHECER O MÉTODO ORIGEM <i class="pi pi-arrow-right"></i>
+          </button>
+        </article>
+
+        <article class="scope-item authorial-card">
+          <div class="authorial-top">
+            <i class="pi pi-book"></i>
+            <span class="authorial-kicker">LIVRO EM PREPARAÇÃO</span>
+          </div>
+          <h3 class="scope-name font-editorial">Nós Duas, o Campo e a Cura</h3>
+          <p class="scope-desc">
+            Livro em preparação, escrito por Waleska Silveira e Érica Martins. A obra nasce da experiência terapêutica
+            compartilhada e reúne relatos e reflexões sobre o campo, os processos inconscientes e os novos sentidos que
+            surgem na relação terapêutica.
+          </p>
+          <p class="authorial-format">
+            <i class="pi pi-pencil"></i> Escrita conjunta a partir da vivência clínica e transpessoal.
+          </p>
+          <button class="btn-authorial-link"
+            (click)="whatsapp('Olá! Gostaria de receber novidades sobre o lançamento do livro Nós Duas, o Campo e a Cura.')">
+            RECEBER NOVIDADES DO LIVRO <i class="pi pi-whatsapp"></i>
+          </button>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+</div>
