@@ -161,16 +161,24 @@ img {
   letter-spacing: 0.18em !important;
   font-weight: 600 !important;
   text-transform: uppercase !important;
-  padding: 0.9rem 1.85rem !important;
+  padding: 0.9rem 1.35rem !important;
   border-radius: 3px !important;
   cursor: pointer;
-  white-space: nowrap;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.4;
   transition: var(--transition-smooth) !important;
   box-shadow: var(--shadow-subtle);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.55rem;
+
+  @media (min-width: 640px) {
+    padding: 0.9rem 1.85rem !important;
+    white-space: nowrap;
+  }
 
   &:hover {
     background: var(--primary-dark) !important;
@@ -189,16 +197,24 @@ img {
   letter-spacing: 0.18em !important;
   font-weight: 600 !important;
   text-transform: uppercase !important;
-  padding: 0.9rem 1.85rem !important;
+  padding: 0.9rem 1.35rem !important;
   border-radius: 3px !important;
   cursor: pointer;
-  white-space: nowrap;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.4;
   transition: var(--transition-smooth) !important;
   box-shadow: 0 6px 20px rgba(166, 82, 44, 0.25);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.55rem;
+
+  @media (min-width: 640px) {
+    padding: 0.9rem 1.85rem !important;
+    white-space: nowrap;
+  }
 
   &:hover {
     background: var(--terracotta-dark) !important;
@@ -217,15 +233,23 @@ img {
   letter-spacing: 0.18em !important;
   font-weight: 600 !important;
   text-transform: uppercase !important;
-  padding: 0.85rem 1.75rem !important;
+  padding: 0.85rem 1.3rem !important;
   border-radius: 3px !important;
   cursor: pointer;
-  white-space: nowrap;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.4;
   transition: var(--transition-smooth) !important;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.55rem;
+
+  @media (min-width: 640px) {
+    padding: 0.85rem 1.75rem !important;
+    white-space: nowrap;
+  }
 
   &:hover {
     background: var(--primary-color) !important;
@@ -243,16 +267,24 @@ img {
   letter-spacing: 0.18em !important;
   font-weight: 600 !important;
   text-transform: uppercase !important;
-  padding: 0.9rem 1.85rem !important;
+  padding: 0.9rem 1.35rem !important;
   border-radius: 3px !important;
   cursor: pointer;
-  white-space: nowrap;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.4;
   transition: var(--transition-smooth) !important;
   box-shadow: var(--shadow-gold);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.55rem;
+
+  @media (min-width: 640px) {
+    padding: 0.9rem 1.85rem !important;
+    white-space: nowrap;
+  }
 
   &:hover {
     background: var(--gold-dark) !important;
