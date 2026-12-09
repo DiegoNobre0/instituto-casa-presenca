@@ -26,6 +26,7 @@ import { ServicesComponent } from './pages/services/services.component';
 import { EmpresasComponent } from './pages/empresas/empresas.component';
 import { ContatoComponent } from './pages/contato/contato.component';
 import { MetodoOrigemComponent } from './pages/metodo-origem/metodo-origem.component';
+import { LinksComponent } from './pages/links/links.component';
 
 @NgModule({
   declarations: [
@@ -38,7 +39,8 @@ import { MetodoOrigemComponent } from './pages/metodo-origem/metodo-origem.compo
     ServicesComponent,
     EmpresasComponent,
     ContatoComponent,
-    MetodoOrigemComponent
+    MetodoOrigemComponent,
+    LinksComponent
   ],
   imports: [
     BrowserModule,

@@ -20,9 +20,14 @@
           Tire dúvidas sobre as próximas datas do <strong>Um Dia para a Vida</strong>, projetos autorais ou propostas
           para grupos e empresas.
         </p>
-        <button class="btn-terracotta-luxury" (click)="whatsapp()">
-          <i class="pi pi-whatsapp"></i> FALAR NO WHATSAPP
-        </button>
+        <div class="whatsapp-stack">
+          <button class="btn-terracotta-luxury" (click)="whatsapp(undefined, 'erica')">
+            <i class="pi pi-whatsapp"></i> WHATSAPP — ÉRICA
+          </button>
+          <button class="btn-outline-luxury" (click)="whatsapp(undefined, 'waleska')">
+            <i class="pi pi-whatsapp"></i> WHATSAPP — WALESKA
+          </button>
+        </div>
       </div>
 
       <div class="info-card">
@@ -68,10 +73,16 @@
           Seja para participar de uma roda presencial, conhecer o Método ORIGEM ou construir uma vivência sob medida
           para sua equipe, estamos disponíveis no WhatsApp para acolher sua solicitação.
         </p>
-        <button class="btn-primary-luxury"
-          (click)="whatsapp('Olá Waleska e Érica! Vi o site do Instituto Casa Presença e gostaria de conversar.')">
-          <i class="pi pi-whatsapp"></i> INICIAR CONVERSA NO WHATSAPP
-        </button>
+        <div class="invite-actions">
+          <button class="btn-terracotta-luxury"
+            (click)="whatsapp('Olá Érica! Vi o site do Instituto Casa Presença e gostaria de conversar.', 'erica')">
+            <i class="pi pi-whatsapp"></i> FALAR COM ÉRICA
+          </button>
+          <button class="btn-primary-luxury"
+            (click)="whatsapp('Olá Waleska! Vi o site do Instituto Casa Presença e gostaria de conversar.', 'waleska')">
+            <i class="pi pi-whatsapp"></i> FALAR COM WALESKA
+          </button>
+        </div>
       </div>
     </div>
   </section>

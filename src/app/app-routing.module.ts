@@ -6,6 +6,7 @@ import { ServicesComponent } from './pages/services/services.component';
 import { EmpresasComponent } from './pages/empresas/empresas.component';
 import { ContatoComponent } from './pages/contato/contato.component';
 import { MetodoOrigemComponent } from './pages/metodo-origem/metodo-origem.component';
+import { LinksComponent } from './pages/links/links.component';
 
 const routes: Routes = [
   { path: '', component: HomeComponent },
@@ -16,6 +17,9 @@ const routes: Routes = [
   { path: 'metodo-origem', component: MetodoOrigemComponent },
   { path: 'origem', redirectTo: 'metodo-origem', pathMatch: 'full' },
   { path: 'contato', component: ContatoComponent },
+  { path: 'links', component: LinksComponent },
+  { path: 'bio', redirectTo: 'links', pathMatch: 'full' },
+  { path: 'instagram', redirectTo: 'links', pathMatch: 'full' },
   { path: '**', redirectTo: '' }
 ];
 

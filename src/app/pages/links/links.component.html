@@ -1,0 +1,97 @@
+<main class="bio-links-page">
+  <div class="bio-ambient-glow"></div>
+
+  <div class="bio-shell">
+    <!-- Cabeçalho da Marca -->
+    <header class="bio-header">
+      <div class="bio-logo-badge">
+        <img src="assets/instituto/logo-simbolo.png" alt="Instituto Casa Presença" class="bio-logo">
+      </div>
+      <span class="bio-handle">&#64;casapresencainstituto</span>
+      <h1 class="bio-title font-editorial">Instituto Casa Presença</h1>
+      <p class="bio-subtitle">
+        Um espaço de encontro, presença e conexão. Experiências de cuidado e desenvolvimento humano.
+      </p>
+    </header>
+
+    <!-- Link Principal para o Site -->
+    <section class="bio-section" aria-label="Site Oficial">
+      <a routerLink="/" class="bio-primary-card">
+        <div class="card-icon-wrap primary">
+          <i class="pi pi-globe"></i>
+        </div>
+        <div class="card-text-wrap">
+          <span class="card-kicker">SITE OFICIAL</span>
+          <strong class="card-title">Acessar o Site do Instituto</strong>
+          <span class="card-desc">Conheça nossa história, vivências e projetos</span>
+        </div>
+        <i class="pi pi-arrow-right card-arrow"></i>
+      </a>
+    </section>
+
+    <!-- Canais Diretos de WhatsApp -->
+    <section class="bio-section" aria-label="Atendimento no WhatsApp">
+      <span class="section-label">CONVERSE NO WHATSAPP</span>
+
+      <div class="whatsapp-cards-stack">
+        <button type="button" class="bio-whatsapp-card" (click)="openWhatsapp('erica')">
+          <img src="assets/instituto/erica-martins.jpg" alt="Érica Martins" class="founder-avatar">
+          <div class="card-text-wrap">
+            <span class="card-kicker">WHATSAPP • ÉRICA MARTINS</span>
+            <strong class="card-title">Falar com Érica</strong>
+            <span class="card-desc">{{ whatsappService.ericaDisplayPhone }} • Terapeuta Transpessoal</span>
+          </div>
+          <span class="wa-badge">
+            <i class="pi pi-whatsapp"></i>
+          </span>
+        </button>
+
+        <button type="button" class="bio-whatsapp-card" (click)="openWhatsapp('waleska')">
+          <img src="assets/instituto/waleska-silveira.jpg" alt="Waleska Silveira" class="founder-avatar">
+          <div class="card-text-wrap">
+            <span class="card-kicker">WHATSAPP • WALESKA SILVEIRA</span>
+            <strong class="card-title">Falar com Waleska</strong>
+            <span class="card-desc">{{ whatsappService.waleskaDisplayPhone }} • Psicanalista &amp; Hipnoterapeuta</span>
+          </div>
+          <span class="wa-badge">
+            <i class="pi pi-whatsapp"></i>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Atalhos para Páginas do Site -->
+    <section class="bio-section" aria-label="Explorar no Site">
+      <span class="section-label">EXPLORAR NO SITE</span>
+
+      <div class="secondary-links-stack">
+        <a *ngFor="let item of siteLinks" [routerLink]="item.route" class="bio-secondary-card">
+          <div class="card-icon-wrap">
+            <i [class]="item.icon"></i>
+          </div>
+          <div class="card-text-wrap">
+            <strong class="card-title">{{ item.title }}</strong>
+            <span class="card-desc">{{ item.subtitle }}</span>
+          </div>
+          <i class="pi pi-chevron-right card-arrow"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- Rodapé da Tela de Links -->
+    <footer class="bio-footer">
+      <div class="bio-socials">
+        <a [href]="whatsappService.instagramInstituto" target="_blank" rel="noopener noreferrer" class="social-pill">
+          <i class="pi pi-instagram"></i> &#64;casapresencainstituto
+        </a>
+        <a [href]="whatsappService.instagramErica" target="_blank" rel="noopener noreferrer" class="social-pill">
+          <i class="pi pi-instagram"></i> &#64;ericamartins_terapeuta
+        </a>
+        <a [href]="whatsappService.instagramWaleska" target="_blank" rel="noopener noreferrer" class="social-pill">
+          <i class="pi pi-instagram"></i> &#64;waleskasilveirapsi
+        </a>
+      </div>
+      <p class="bio-copyright">Instituto Casa Presença • Presença, Cuidado &amp; Conexão</p>
+    </footer>
+  </div>
+</main>

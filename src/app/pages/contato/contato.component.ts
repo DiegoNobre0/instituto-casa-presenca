@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { WhatsappService } from 'src/app/services/whatsapp.service';
+import { FounderContact, WhatsappService } from 'src/app/services/whatsapp.service';
 
 @Component({
   selector: 'app-contato',
@@ -7,9 +7,9 @@ import { WhatsappService } from 'src/app/services/whatsapp.service';
   styleUrls: ['./contato.component.scss']
 })
 export class ContatoComponent {
-  constructor(private whatsappService: WhatsappService) {}
+  constructor(public whatsappService: WhatsappService) {}
 
-  whatsapp(customMsg?: string): void {
-    this.whatsappService.open(customMsg);
+  whatsapp(customMsg?: string, person: FounderContact = 'waleska'): void {
+    this.whatsappService.open(customMsg, person);
   }
 }
