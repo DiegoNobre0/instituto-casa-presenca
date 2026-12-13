@@ -224,6 +224,14 @@
     object-position: center 15%;
     border: 2px solid rgba(196, 143, 54, 0.5);
     flex-shrink: 0;
+
+    &.founder-avatar-erica {
+      object-position: 68% 18%;
+    }
+
+    &.founder-avatar-waleska {
+      object-position: 68% 24%;
+    }
   }
 
   .card-text-wrap {
